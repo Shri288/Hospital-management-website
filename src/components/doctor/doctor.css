@@ -1,0 +1,55 @@
+.doctor-profiles {
+    text-align: center;
+    padding: 2em;
+    background-color: #f4f4f4;
+    background-image: url("dbg.jpg");
+    background-size: cover;
+    background-position: center;
+  }
+  
+  .doctor-profiles h1 {
+    font-size: 36px;
+    margin-bottom: 1.5em;
+    color: #333;
+  }
+  
+  .profile-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+  }
+  
+  .profile-card {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 300px;
+    padding: 1em;
+    margin: 1em;
+    text-align: center;
+    transition: transform 0.3s;
+  }
+  
+  .profile-card:hover {
+    transform: scale(1.05);
+  }
+  
+  .doctor-image {
+    width: 100%;
+    border-radius: 50%;
+    margin-bottom: 1em;
+  }
+  
+  .profile-card h2 {
+    font-size: 24px;
+    margin-bottom: 0.5em;
+  }
+  
+  .profile-card p {
+    font-size: 16px;
+    color: #555;
+  }
+  
+  .profile-card p strong {
+    color: #333;
+  }

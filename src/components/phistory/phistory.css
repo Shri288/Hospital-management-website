@@ -1,0 +1,87 @@
+/* Patient History Page Styles */
+.patient-history-page {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+    border-radius: 8px;
+    background-color: #f4f4f4;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  h1 {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  .history-list {
+    margin-bottom: 30px;
+  }
+  
+  .history-list h2 {
+    text-align: center;
+    margin-bottom: 15px;
+  }
+  
+  .history-list ul {
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  .history-list li {
+    padding: 10px;
+    background-color: #e4f4e4;
+    margin-bottom: 10px;
+    border-radius: 5px;
+  }
+  
+  .history-list div {
+    margin-bottom: 5px;
+  }
+  
+  .add-record {
+    text-align: center;
+    margin-top: 30px;
+  }
+  
+  .add-record form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .add-record div {
+    margin-bottom: 15px;
+    width: 100%;
+    max-width: 400px;
+  }
+  
+  .add-record input,
+  .add-record textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+  }
+  
+  .add-record button {
+    padding: 15px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 100%;
+  }
+  
+  .add-record button:hover {
+    background-color: #45a049;
+  }
+  
+  .message {
+    margin-top: 20px;
+    font-size: 18px;
+    color: green;
+  }
+  

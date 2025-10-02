@@ -1,0 +1,24 @@
+.emergency-button {
+    position: fixed;
+    bottom: 90px; /* Placed below the chatbot */
+    right: 20px;
+    background-color: rgb(241, 237, 237);
+    color: white;
+    border: none;
+    width: 50px;
+    height: 50px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 50%; /* Makes it circular */
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: 0.3s ease-in-out;
+  }
+  
+  .emergency-button:hover {
+    background-color: rgb(247, 239, 239);
+  }
+  

@@ -1,0 +1,188 @@
+/* General Styles */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.homepage {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1; /* Allow content to take up remaining space */
+  justify-content: space-between;
+}
+
+/* Navigation Bar */
+.navbar {
+  background-color: #003366; /* Dark Blue */
+  padding: 1rem;
+}
+
+.navbar .logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.navbar nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: flex-start;
+  gap: 1rem;
+}
+
+.navbar nav ul li {
+  display: inline;
+}
+
+.navbar nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 1rem;
+}
+
+.login-button,
+.signup-button {
+  background-color: #00b300; /* Light Green */
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Hero Section */
+.hero-section {
+  text-align: center;
+  padding: 4rem 2rem;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+}
+
+.hero-content h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.cta-button {
+  padding: 0.75rem 1.5rem;
+  background-color: #00b300;
+  color: white;
+  text-decoration: none;
+  font-size: 1.2rem;
+  border-radius: 5px;
+}
+
+/* Services Section */
+.services-section {
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.services-section h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+.service-cards {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 1rem;
+}
+
+.service-card {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 8px;
+  text-align: center;
+  width: 30%;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Specialist Section */
+.specialist-section {
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.specialist-section h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+.specialist-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 columns for specialist cards */
+  gap: 1rem;
+  justify-items: center;
+}
+
+.specialist-card {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 8px;
+  width: 100%; /* Cards will fit within their grid columns */
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Footer */
+.footer {
+  background-color: #003366; /* Dark Blue */
+  color: white;
+  padding: 2rem 4rem;
+  display: flex;
+  justify-content: space-between;
+  flex-shrink: 0; /* Prevent footer from shrinking */
+  width: 100%;
+  bottom: 0;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.contact-info h3,
+.quick-links h3 {
+  font-size: 1.5rem;
+}
+
+.contact-info address,
+.quick-links ul {
+  font-size: 1rem;
+}
+
+.quick-links ul {
+  list-style: none;
+}
+
+.quick-links ul li {
+  margin-bottom: 0.5rem;
+}
+
+.quick-links ul li a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.quick-links ul li a:hover {
+  color: #00b300;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 2rem;
+  font-size: 1rem;
+  background-color: #003366; /* Dark Blue */
+  padding: 1rem 0;
+}

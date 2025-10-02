@@ -1,0 +1,107 @@
+/* Medical Checkup Page Styles */
+.medical-checkup-page {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+    border-radius: 8px;
+    background-color: #f4f4f4;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  h1 {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  .package-list {
+    margin-bottom: 30px;
+  }
+  
+  .package-list h2 {
+    text-align: center;
+    margin-bottom: 15px;
+  }
+  
+  .package-list ul {
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .package-list button {
+    padding: 10px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 100%;
+  }
+  
+  .package-list button:hover {
+    background-color: #45a049;
+  }
+  
+  .package-details {
+    padding: 20px;
+    background-color: #e4f4e4;
+    border-radius: 8px;
+    margin-bottom: 30px;
+  }
+  
+  .package-details h3 {
+    margin-bottom: 10px;
+  }
+  
+  .package-details p {
+    margin: 10px 0;
+  }
+  
+  .appointment-form {
+    text-align: center;
+  }
+  
+  .appointment-form form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .appointment-form div {
+    margin-bottom: 15px;
+    width: 100%;
+    max-width: 400px;
+  }
+  
+  .appointment-form input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+  }
+  
+  .appointment-form button {
+    padding: 15px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 100%;
+  }
+  
+  .appointment-form button:hover {
+    background-color: #45a049;
+  }
+  
+  .message {
+    margin-top: 20px;
+    font-size: 18px;
+    color: green;
+  }
+  

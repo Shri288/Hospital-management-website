@@ -1,0 +1,72 @@
+.outpatient-services-page {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    padding: 20px;
+  }
+  
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #007bff;
+    padding: 15px 30px;
+    color: white;
+  }
+  
+  .navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+  }
+  
+  .navbar a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+  }
+  
+  .outpatient-content {
+    text-align: center;
+    padding: 40px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 800px;
+    margin: 40px auto;
+  }
+  
+  .outpatient-content h1 {
+    color: #007bff;
+    margin-bottom: 20px;
+  }
+  
+  .outpatient-content ul {
+    text-align: left;
+    margin: 20px auto;
+    max-width: 600px;
+  }
+  
+  .outpatient-content ul li {
+    padding: 10px 0;
+    font-size: 16px;
+    color: #333;
+  }
+  
+  .appointment-section {
+    margin-top: 30px;
+  }
+  
+  .appointment-button {
+    background-color: #28a745;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  
+  .appointment-button:hover {
+    background-color: #218838;
+  }
+  
